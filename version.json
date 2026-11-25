@@ -1,14 +1,17 @@
 {
-  "version": "1.5.0",
-  "build": 28,
+  "version": "1.6.0",
+  "build": 30,
   "minSupportedBuild": 1,
   "isMandatory": false,
-  "title": "Dataran Kutub Menanti!",
+  "seasonOff": false,
+  "title": "Misi & Koleksi!",
   "changelog": [
-    "BARU: Bab VI Dataran Kutub dengan 4 bos beku, tema es, salju & musik baru",
-    "BARU: Pekan Kutub, event dengan hadiah skin tabung Kristal Es Kutub",
-    "BARU: Tiap bos kutub punya aturan khas: tabung bisa membeku sementara",
-    "PERBAIKAN: tombol Back menutup dialog, tampilan dirapikan & terjemahan diperluas"
+    "BARU: tab Koleksi (Buku Bos, Lemari Tabung, Lencana Bab) dengan hadiah bertingkat",
+    "BARU: Peti Misi harian & mingguan, lebih banyak jenis misi",
+    "BARU: 2 prestasi baru untuk kolektor",
+    "PERBAIKAN: level terakhirmu tidak lagi tertimpa setelah Tantangan Harian, Arena, atau Menara",
+    "PENINGKATAN: animasi menuang cairan lebih halus dan responsif",
+    "PENINGKATAN: efek menyesuaikan otomatis di HP yang lambat"
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.damian.aetheria.watersort"
 }
