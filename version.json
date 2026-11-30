@@ -1,17 +1,20 @@
 {
-  "version": "1.6.0",
-  "build": 30,
+  "version": "1.6.2",
+  "build": 32,
   "minSupportedBuild": 1,
   "isMandatory": false,
   "seasonOff": false,
-  "title": "Misi & Koleksi!",
+  "comfortOff": false,
+  "microOff": false,
+  "title": "Perbaikan Tabung Iklan!",
   "changelog": [
-    "BARU: tab Koleksi (Buku Bos, Lemari Tabung, Lencana Bab) dengan hadiah bertingkat",
-    "BARU: Peti Misi harian & mingguan, lebih banyak jenis misi",
-    "BARU: 2 prestasi baru untuk kolektor",
+    "PERBAIKAN: tabung ekstra setelah menonton iklan kini selalu muncul",
+    "PERBAIKAN: hitung mundur bos berhenti selama iklan hadiah tampil (sebelumnya waktu habis saat menonton iklan)",
     "PERBAIKAN: level terakhirmu tidak lagi tertimpa setelah Tantangan Harian, Arena, atau Menara",
     "PENINGKATAN: animasi menuang cairan lebih halus dan responsif",
-    "PENINGKATAN: efek menyesuaikan otomatis di HP yang lambat"
+    "BARU: Efek Visual Penuh / Seimbang / Hemat di Pengaturan, layar lebih tenang dan ringan; mengikuti pengaturan kurangi gerakan Android",
+    "PENINGKATAN: efek menyesuaikan otomatis di HP yang lambat",
+    "PERBAIKAN: sisa teks berbahasa Indonesia di menu (Sihir, Toko, Tantangan, Pengaturan) dan keterangan tombol kini ikut bahasa pilihan"
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.damian.aetheria.watersort"
 }
