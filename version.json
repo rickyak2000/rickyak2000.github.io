@@ -10,6 +10,7 @@
   "changelog": [
     "PERBAIKAN: tabung ekstra setelah menonton iklan kini selalu muncul",
     "PERBAIKAN: hitung mundur bos berhenti selama iklan hadiah tampil (sebelumnya waktu habis saat menonton iklan)",
+    "BARU: sebelum iklan hadiah, game kini menjelaskan hadiahnya dan Anda bisa memilih Tonton iklan atau Tidak, terima kasih",
     "PERBAIKAN: level terakhirmu tidak lagi tertimpa setelah Tantangan Harian, Arena, atau Menara",
     "PENINGKATAN: animasi menuang cairan lebih halus dan responsif",
     "BARU: Efek Visual Penuh / Seimbang / Hemat di Pengaturan, layar lebih tenang dan ringan; mengikuti pengaturan kurangi gerakan Android",
